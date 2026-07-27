@@ -49,5 +49,32 @@ curl -X 'POST' \
 }'
 ```
 
+
+
+## 📁 Production Directory Structure
+
+```text
+📁 ml-credit-card-fraud/
+├── 📄 README.md
+├── 📁 config/
+│   └── 📄 settings.yaml
+├── 📄 requirements.txt
+├── 📁 src/
+│   ├── 📄 __init__.py
+│   ├── 📄 api.py
+│   ├── 📄 features.py
+│   └── 📄 xgboost_model.py
+└── 📁 tests/
+    ├── 📄 __init__.py
+    └── 📄 test_smoke.py
+```
+
+## 🧪 Running Automated Tests
+
+To run the automated production test suite, execute:
+
+```bash
+pytest tests/  # or python -m unittest discover -s tests
+```
 ## 📝 License
 MIT License

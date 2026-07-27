@@ -1,0 +1,4 @@
+# Production settings for ml-credit-card-fraud
+app_name: ml-credit-card-fraud
+version: 1.0.0
+environment: production
